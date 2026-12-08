@@ -1,0 +1,60 @@
+{
+  "name": "react-native-nitro-app-blocker",
+  "version": "1.0.0",
+  "description": "App blocking for Expo apps on Nitro. iOS: Screen Time (FamilyControls, ManagedSettings, DeviceActivity). Android: UsageStats + overlay.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "files": [
+    "src",
+    "app.plugin.js",
+    "plugin/src",
+    "targets",
+    "nitrogen",
+    "nitro.json",
+    "react-native.config.js",
+    "NitroAppBlocker.podspec",
+    "ios/*.swift",
+    "ios/Shared",
+    "android/build.gradle",
+    "android/gradle.properties",
+    "android/fix-prefab.gradle",
+    "android/CMakeLists.txt",
+    "android/src"
+  ],
+  "scripts": {
+    "specs": "nitrogen",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test plugin/test/*.test.js && swift test --package-path ios"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "nitro",
+    "app-blocker",
+    "screen-time",
+    "family-controls",
+    "usage-stats"
+  ],
+  "author": "",
+  "license": "MIT",
+  "homepage": "https://github.com/jadennguyendev/react-native-nitro-app-blocker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jadennguyendev/react-native-nitro-app-blocker.git"
+  },
+  "dependencies": {
+    "@bacons/apple-targets": "^4.0.0"
+  },
+  "peerDependencies": {
+    "expo": ">=55.0.0",
+    "react-native": ">=0.80.0",
+    "react-native-nitro-modules": ">=0.37.0"
+  },
+  "devDependencies": {
+    "nitrogen": "0.37.2",
+    "react-native-nitro-modules": "0.37.2",
+    "typescript": "~5.9.2"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": ["appblocker"],
+  "ios": {
+    "iosModuleName": "NitroAppBlocker"
+  },
+  "android": {
+    "androidNamespace": ["appblocker"],
+    "androidCxxLibName": "NitroAppBlocker"
+  },
+  "autolinking": {
+    "AppBlocker": {
+      "ios": {
+        "language": "swift",
+        "implementationClassName": "HybridAppBlocker"
+      },
+      "android": {
+        "language": "kotlin",
+        "implementationClassName": "HybridAppBlocker"
+      }
+    }
+  },
+  "ignorePaths": ["**/node_modules", "targets", "plugin"]
+}

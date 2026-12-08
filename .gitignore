@@ -1,0 +1,7 @@
+node_modules/
+build/
+.expo/
+android/build/
+*.tsbuildinfo
+.DS_Store
+ios/.build/
