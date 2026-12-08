@@ -45,7 +45,7 @@
     "url": "git+https://github.com/jadennguyendev/react-native-nitro-app-blocker.git"
   },
   "dependencies": {
-    "@bacons/apple-targets": "^4.0.0"
+    "@bacons/apple-targets": "^5.0.0"
   },
   "peerDependencies": {
     "expo": ">=55.0.0",
