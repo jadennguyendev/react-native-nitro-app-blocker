@@ -55,6 +55,6 @@
   "devDependencies": {
     "nitrogen": "0.37.2",
     "react-native-nitro-modules": "0.37.2",
-    "typescript": "~5.9.2"
+    "typescript": "~7.0.2"
   }
 }
